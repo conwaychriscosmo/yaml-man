@@ -1,0 +1,50 @@
+{
+  "name": "react-app-configurator",
+  "version": "1.0.0",
+  "description": "Extract and make React/React Native apps highly configurable via YAML files",
+  "main": "refactor.js",
+  "scripts": {
+    "extract": "node refactor.js",
+    "preview": "node preview-changes.js",
+    "validate": "node validate-config.js",
+    "generate-template": "node generate-template.js",
+    "restore": "node restore-original.js"
+  },
+  "bin": {
+    "app-configurator": "./refactor.js"
+  },
+  "dependencies": {
+    "acorn": "^8.11.3",
+    "acorn-jsx": "^5.3.2",
+    "acorn-walk": "^8.3.2",
+    "js-yaml": "^4.1.0",
+    "cli-progress": "^3.12.0",
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.6",
+    "glob": "^8.1.0",
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "@babel/core": "^7.23.6",
+    "@babel/preset-env": "^7.23.6"
+  },
+  "keywords": [
+    "react",
+    "react-native", 
+    "configuration",
+    "yaml",
+    "template",
+    "customization",
+    "refactoring"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/react-app-configurator.git"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
